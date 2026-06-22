@@ -305,7 +305,7 @@ bool enteredCloudFromBelow = not na(cloudBottomPrev) and close[1] < cloudBottomP
 bool enteredCloudFromAbove = not na(cloudTopPrev) and close[1] > cloudTopPrev and nowInCloud
 
 bool bullishTkCross = tkState == 1 and tkState[1] != 1
-bool bearishTkCross = tkState == -1 and tkState[1] != 1
+bool bearishTkCross = tkState == -1 and tkState[1] != -1
 
 bool longBreakoutState = enableBreakout and allowLong and htfBullOk and ctfScore >= 2 and priorInCloud and not na(cloudTopNow) and close > cloudTopNow
 bool shortBreakoutState = enableBreakout and allowShort and htfBearOk and ctfScore <= -2 and priorInCloud and not na(cloudBottomNow) and close < cloudBottomNow
