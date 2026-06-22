@@ -3,3 +3,39 @@
 *.tmp
 optimizer/output/
 optimizer/*.local.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- ML / data artifacts (large, local only) ----
+*.gguf
+*.bin
+*.pt
+*.onnx
+*.safetensors
+*.csv
+data/
+
+# ---- OS / IDE ----
+.idea/
+.vscode/
